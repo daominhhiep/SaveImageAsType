@@ -2,13 +2,14 @@
   "manifest_version": 3,
   "name": "Save Image As Type",
   "version": "0.1.0",
-  "description": "Save any right-clicked image as PNG, JPEG, or WebP.",
+  "description": "Save any right-clicked image as PNG, JPEG, or WebP with real conversion.",
   "minimum_chrome_version": "109",
   "permissions": [
     "contextMenus",
     "downloads",
     "notifications",
-    "offscreen"
+    "offscreen",
+    "activeTab"
   ],
   "host_permissions": [
     "<all_urls>"
